@@ -17,7 +17,13 @@ interface ChatSession {
   timestamp: Date;
   lastMessage: string;
 }
-
+interface ChatSession {
+  id: string;
+  title: string;
+  messages: Message[];
+  timestamp: Date;
+  lastMessage: string;
+}
 interface ChatModalProps {
   isOpen: boolean;
   onClose: () => void;
